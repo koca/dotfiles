@@ -36,3 +36,5 @@ rotz link
 ```sh
 ./setup/mac/after
 ```
+
+<!-- TEST: dummy PR line, safe to discard (2026-12-16) -->
